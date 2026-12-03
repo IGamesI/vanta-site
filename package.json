@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "render:showcase": "remotion render remotion/index.jsx VantaShowcase public/videos/vanta-showcase.mp4 --codec=h264 --crf=24"
   },
   "description": "",
   "dependencies": {
@@ -14,6 +15,8 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@remotion/cli": "^4.0.548",
+    "remotion": "^4.0.548",
     "wrangler": "^4.170.0"
   },
   "private": true

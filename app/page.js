@@ -37,9 +37,13 @@ export default function Home() {
     <section className="shell" id="workspace" aria-label="VANTA workspace preview">
       <figure className="showcase">
         <div className="device"><div className="device-bar"><span className="device-dots" aria-hidden="true"><i /><i /><i /></span><span>VANTA for Windows</span><span>Work</span></div>
-          <img className="product-image" src="/images/workspace.jpg" width="1440" height="920" fetchPriority="high" alt="VANTA showing an example coding conversation, a JavaScript code block, and a Review changes button for one file." />
+          <video className="product-image" width="1280" height="720" controls playsInline preload="none" poster="/images/workspace.jpg" aria-label="VANTA showcase, 19 seconds">
+            <source src="/videos/vanta-showcase.mp4" type="video/mp4" />
+            <track kind="captions" src="/videos/vanta-showcase.vtt" srcLang="en" label="English" />
+            <a href="/videos/vanta-showcase.mp4">Download the showcase video</a>
+          </video>
         </div>
-        <figcaption>An example project in VANTA.</figcaption>
+        <figcaption>See Chat, Work, and file review in VANTA. The video has no audio.</figcaption>
       </figure>
     </section>
     <section className="shell split features" aria-labelledby="work-heading">

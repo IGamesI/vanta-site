@@ -10,7 +10,7 @@ export const metadata = {
   openGraph: { type: "website", siteName: "VANTA", images: [{ url: "/images/workspace.jpg", width: 1440, height: 920, alt: "VANTA Work mode with an example file change" }] },
   twitter: { card: "summary_large_image", images: ["/images/workspace.jpg"] },
   icons: { icon: "/vanta.svg" },
-  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION || "iGN2Im4vUNvo1hmHrc6rbE38nGmiJo0TewB5ujz5XGs" },
 };
 
 export function Mark() {
