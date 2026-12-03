@@ -12,7 +12,7 @@ a{color:inherit;text-underline-offset:.2em} img{max-width:100%;height:auto}butto
 .button:active{transform:translateY(1px)}.primary{background:var(--pond);color:#fff}.primary:hover{background:#254f41}
 .header-download{border-color:#9caf9f;background:transparent;min-height:42px}.header-download:hover{background:#e2ece0}
 .hero{position:relative;display:grid;grid-template-columns:1fr .65fr;align-items:center;gap:45px;padding-block:clamp(62px,9vw,118px) clamp(44px,6vw,82px);isolation:isolate}
-.hero h1{font-size:clamp(58px,9vw,124px);line-height:.96;font-weight:750;letter-spacing:-.08em}
+.hero h1{font-size:clamp(58px,9vw,124px);line-height:.96;font-weight:750;letter-spacing:-.065em;word-spacing:.04em}
 .hero p{margin:28px 0 23px;color:var(--muted);max-width:42ch;font-size:clamp(17px,2vw,21px)}
 .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 23px}.text-link,.release-link{display:inline-flex;align-items:center;gap:9px;font-weight:750}
 .hero .release{display:block;margin-top:12px;color:var(--muted);font-size:13px;font-weight:650}.release span,.download-panel p span{margin-inline:6px;opacity:.75}
@@ -23,7 +23,7 @@ a{color:inherit;text-underline-offset:.2em} img{max-width:100%;height:auto}butto
 .device{border:1px solid #72887b;border-radius:11px;overflow:hidden;box-shadow:0 20px 34px #06120d80;background:#101316}
 .device-bar{display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;gap:8px;min-height:31px;padding:0 12px;font-size:11px;text-align:center;background:#182522;border-bottom:1px solid #40534a}.device-bar>span:last-child{text-align:right}
 .device-dots{display:flex;gap:4px}.device-dots i{width:7px;height:7px;border-radius:50%;background:#73857e}
-.product-image{display:block;width:100%;height:auto}.showcase figcaption{font-size:13px;margin-top:10px}
+.product-image{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#101316}.showcase figcaption{font-size:13px;margin-top:10px}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,95px);align-items:start}
 h2{font-size:clamp(33px,4.9vw,65px);font-weight:750;line-height:1.04;letter-spacing:-.058em;max-width:14ch}
 .features,.faq{padding-block:clamp(65px,10vw,138px)}

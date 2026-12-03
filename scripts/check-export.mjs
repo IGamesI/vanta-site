@@ -18,6 +18,13 @@ for (const [file, route] of expectedRoutes) {
 }
 assert.ok(robots.includes(origin + "/sitemap.xml"));
 const home = await readFile(new URL("index.html", root), "utf8");
-assert.ok(home.includes("https://github.com/IGamesI/vanta-site/releases/download/v2.3.1/VANTA-Setup.exe"));
+assert.match(home, /https:\/\/github\.com\/IGamesI\/vanta-site\/releases\/download\/v\d+\.\d+\.\d+\/VANTA-Setup\.exe/);
 assert.ok(home.includes("SoftwareApplication"));
-console.log("Verified exported routes, canonicals, sitemap, robots, metadata, and installer URL.");
+const video = await readFile(new URL("videos/vanta-showcase.mp4", root));
+const captions = await readFile(new URL("videos/vanta-showcase.vtt", root), "utf8");
+assert.equal(video.toString("ascii", 4, 8), "ftyp", "MP4 is present");
+assert.ok(video.length <= 25 * 1024 * 1024, "MP4 fits the Workers static asset limit");
+assert.match(captions, /^WEBVTT/);
+assert.match(home, /<video[^>]+controls/);
+assert.ok(home.includes("/videos/vanta-showcase.mp4") && home.includes("/videos/vanta-showcase.vtt"));
+console.log("Verified exported routes, canonicals, sitemap, robots, installer URL, and showcase assets.");

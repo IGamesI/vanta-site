@@ -30,7 +30,7 @@ export default function Home() {
     <section className="shell hero" aria-labelledby="headline">
       <div className="hero-main"><h1 id="headline">Your models.<br />Your work.</h1>
       <p>VANTA is a Windows workspace for local AI. Chat with Ollama, work with project files, and review changes before they land.</p>
-      <div className="hero-actions"><Download /><a className="text-link" href="#workspace">See the workspace <ArrowDown size={16} aria-hidden="true" /></a></div>
+      <div className="hero-actions"><Download /><a className="text-link" href="#workspace">Watch the demo <ArrowDown size={16} aria-hidden="true" /></a></div>
       <span className="release">Windows x64 <span aria-hidden="true">/</span> v{release.version}</span></div>
       <div className="hero-accent" aria-hidden="true"><img src="/vanta.svg" width="230" height="250" alt="" /></div>
     </section>

@@ -15,3 +15,5 @@ The GitHub workflow verifies every push to main and each pull request. To let it
 `GOOGLE_SITE_VERIFICATION` and `CLOUDFLARE_WEB_ANALYTICS_TOKEN` are optional public build settings. Add the values from the respective dashboards to the deployment’s variables.
 
 For a new desktop release, publish `VANTA-Setup.exe` and its SHA-256 checksum as GitHub release assets, then update the version, size, URL, and checksum in `app/site.js`.
+
+Rebuild the product film with `npm run render:showcase`. The shipped MP4 and captions are in `public/videos/`.
